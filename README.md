@@ -6,7 +6,7 @@ Vector HUB is a web and Windows desktop app for running an organization. Chat, p
 
 **[Open the live preview](https://vectorhub-demo.vercel.app)**. There is no sign-in. The company in it is made up, your changes stay in your browser, and you can install it from the browser menu.
 
-This repository presents the project. The source code is private.
+This repository presents the project. The full source code is private; [four samples with their tests](samples) are here to read.
 
 ## What it does
 
@@ -72,4 +72,4 @@ As of December 2026 the project has 280 database migrations, 15 Edge Functions, 
 
 ## Rights
 
-Copyright © 2026 Luwis Hengdriano. All rights reserved. The images and text here are for viewing as part of a portfolio.
+Copyright © 2026 Luwis Hengdriano. All rights reserved. The images, text and code samples here are for viewing as part of a portfolio.
